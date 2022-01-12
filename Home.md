@@ -1,2 +1,2 @@
 Welcome to the CharacterCounter wiki!
-This wiki will describe the various features of this program.
+This wiki describes the various features of this program.
