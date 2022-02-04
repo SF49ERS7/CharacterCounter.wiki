@@ -13,4 +13,4 @@ Forces the program to use the GUI. Will throw an exception if used in a headless
 Displays empty values.
 
 `--file /path/to/file.txt`
-Count characters directly from a file, rather than from the user. Also only available in the CLI.
+Count characters directly from a file, rather than from the user.
