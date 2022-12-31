@@ -14,3 +14,6 @@ Displays empty values.
 
 `--file /path/to/file.txt`
 Count characters directly from a file, rather than from the user.
+
+`--url`, `--link`
+Count from a web URL.
